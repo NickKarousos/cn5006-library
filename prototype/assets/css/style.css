@@ -1,0 +1,55 @@
+:root {
+    --library-accent: #0d6efd;
+    --library-dark: #1e293b;
+}
+
+body {
+    color: var(--library-dark);
+    background: linear-gradient(135deg, #c4d7ed 0%, #dce7f3 50%, #cbdbea 100%);
+}
+
+.card {
+    border: 1px solid rgba(15, 23, 42, 0.08);
+}
+
+/* Hero section */
+.hero-card {
+    border: none;
+    border-radius: 1rem;
+    overflow: hidden;
+}
+
+/* Φωτογραφίες βιβλιοθήκης*/
+.library-photo {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 0.5rem;
+}
+
+/* Κουτί χάρτη Leaflet */
+#library-map {
+    width: 100%;
+    height: 320px;
+    border-radius: 0.75rem;
+    z-index: 1;
+}
+
+/* Mobile support */
+@media (min-width: 768px) {
+    .library-photo {
+        height: 260px;
+    }
+
+    #library-map {
+        height: 380px;
+    }
+}
+
+/* Πλάτος και αισθητική για τις κάρτες σύνδεσης & εγγραφής */
+.auth-card {
+    max-width: 500px;
+    margin: 0 auto;
+    border: none;
+    border-radius: 1rem;
+}

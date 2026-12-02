@@ -8,7 +8,7 @@ class Auth
     /**
      * Αρχικοποιεί την κλάση με μια ενεργή σύνδεση PDO.
      *
-     * @param PDO
+     * @param PDO $pdo
      */
     public function __construct(private PDO $pdo)
     {
